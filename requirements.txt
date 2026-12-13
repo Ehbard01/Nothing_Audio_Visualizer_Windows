@@ -1,0 +1,5 @@
+﻿PySide6
+numpy
+soundcard
+winrt-Windows.Media.Control
+winrt-Windows.Storage.Streams
