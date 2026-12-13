@@ -1,142 +1,69 @@
 <div align="center">
 
+# N O T H I N G  <span style="color:#E63946">●</span>  AUDIO VISUALIZER
 
+**A minimalist system audio visualizer for Windows inspired by the Nothing OS aesthetic**
 
-\# N O T H I N G  <span style="color:#E63946">●</span>  AUDIO VISUALIZER
-
-
-
-\*\*Минималистичный системный аудиовизуализатор для Windows в эстетике Nothing OS\*\*
-
-
-
-\[!\[Platform](https://img.shields.io/badge/PLATFORM-WINDOWS%2010%2F11-080808?style=for-the-badge\&logo=windows\&logoColor=F1F1EF)](#)
-
-\[!\[Python](https://img.shields.io/badge/PYTHON-3.11+-080808?style=for-the-badge\&logo=python\&logoColor=F1F1EF)](#)
-
-\[!\[UI](https://img.shields.io/badge/UI-PYSIDE6-E63946?style=for-the-badge\&logo=qt\&logoColor=F1F1EF)](#)
-
-
-
-\[Установка](#-установка) • \[Режимы визуализации](#-режимы-визуализации) • \[Управление](#-горячие-клавиши) • \[Сборка из исходников](#-сборка-из-исходников)
-
-
+![Platform](https://img.shields.io/badge/PLATFORM-WINDOWS%2010%2F11-080808?style=for-the-badge&logo=windows&logoColor=F1F1EF)
+![Python](https://img.shields.io/badge/PYTHON-3.11+-080808?style=for-the-badge&logo=python&logoColor=F1F1EF)
+![UI](https://img.shields.io/badge/UI-PYSIDE6-E63946?style=for-the-badge&logo=qt&logoColor=F1F1EF)
 
 </div>
 
+---
 
+## `01` // OVERVIEW
 
-\---
+**Nothing Audio Visualizer** is a lightweight desktop application for Windows that captures system audio in real time via WASAPI Loopback—no virtual audio cables required—and turns it into responsive visuals styled after **Nothing** (`#080808` / `#F1F1EF` / `#E63946`).
 
+### Key Features
+* **Zero-Setup System Audio Capture** — Works out of the box with any Windows playback device (headphones, speakers, external DACs) via WASAPI Loopback.
+* **5 Visualization Modes** — Ranges from a spinning vinyl disc with live album art to a signature Glyph-inspired interface.
+* **Windows Media Integration (SMTC)** — Automatically displays the currently playing track title and album artwork from Spotify, Yandex Music, browsers, and other media players.
+* **Translucent Overlay Mode** — Frameless, always-on-top desktop widget with adjustable background opacity and free edge/corner resizing.
+* **System Tray Support** — Minimize to tray, switch modes on the fly, and optionally launch automatically with Windows.
 
+---
 
-\## `01` // О ПРОЕКТЕ
+## `02` // VISUALIZATION MODES
 
-
-
-\*\*Nothing Audio Visualizer\*\* — лёгкое десктопное приложение для Windows, которое в реальном времени захватывает системный звук (WASAPI Loopback) без виртуальных кабелей и превращает его в отзывчивую визуализацию в фирменном стиле \*\*Nothing\*\* (`#080808` / `#F1F1EF` / `#E63946`).
-
-
-
-\### Ключевые особенности
-
-\* \*\*Захват системного звука без задержек\*\* — работает с любым устройством вывода Windows (наушники, колонки, внешние ЦАП) через WASAPI Loopback.
-
-\* \*\*5 режимов визуализации\*\* — от пульсирующего винилового диска с обложкой трека до фирменного Glyph-интерфейса.
-
-\* \*\*Интеграция с Windows Media (SMTC)\*\* — автоматическое отображение названия текущего трека и обложки из Яндекс Музыки, Spotify, браузера и других плееров.
-
-\* \*\*Полупрозрачный режим Overlay\*\* — компактный безрамочный виджет поверх всех окон с регулировкой прозрачности и свободной трансформацией.
-
-\* \*\*Работа в системном трее\*\* — сворачивание в трей, быстрое переключение режимов и опция автозапуска вместе с Windows.
-
-
-
-\---
-
-
-
-\## `02` // РЕЖИМЫ ВИЗУАЛИЗАЦИИ
-
-
-
-| Клавиша | Режим | Описание |
-
+| Key | Mode | Description |
 | :---: | :--- | :--- |
+| **`1`** | **CIRCLE** | Rotating vinyl disc displaying the current track's album art (or a custom image), pulsing with bass frequencies inside a dual radial waveform. |
+| **`2`** | **SPECTRUM** | 64-band frequency analyzer with smooth decay, red peak indicators, and high-amplitude glow accents. |
+| **`3`** | **WAVE** | Real-time audio oscilloscope waveform with a red gradient fill. |
+| **`4`** | **DOT MATRIX** | LED dot-matrix equalizer inspired by Nothing's signature dot-matrix typography and displays. |
+| **`5`** | **GLYPH** | Signature Glyph Interface light segments split across bass (red), mid, and high frequencies. |
 
-| \*\*`1`\*\* | \*\*CIRCLE\*\* | Вращающийся диск с обложкой текущего трека (или пользовательским изображением), реагирующий на басы и окружённый двойной радиальной волной. |
+---
 
-| \*\*`2`\*\* | \*\*SPECTRUM\*\* | 64-полосный частотный анализатор с плавным затуханием, красными пиками и подсветкой высоких амплитуд. |
+## `03` // SHORTCUTS
 
-| \*\*`3`\*\* | \*\*WAVE\*\* | Осциллограмма звукового сигнала в реальном времени с градиентным заполнением. |
-
-| \*\*`4`\*\* | \*\*DOT MATRIX\*\* | Матричный светодиодный индикатор в духе dot-matrix дисплеев Nothing. |
-
-| \*\*`5`\*\* | \*\*GLYPH\*\* | Фирменная световая индикация в стиле Glyph Interface с разделением на низкие (красный), средние и высокие частоты. |
-
-
-
-\---
-
-
-
-\## `03` // ГОРЯЧИЕ КЛАВИШИ
-
-
-
-| Комбинация | Действие |
-
+| Shortcut | Action |
 | :--- | :--- |
+| **`1` – `5`** | Switch between visualization modes |
+| **`O`** | Toggle **Overlay** mode (frameless, always on top) |
+| **`W`** / **`Esc`** | Return to standard window mode |
+| **`F11`** | Toggle fullscreen mode |
+| **`C`** | Choose a custom image for **Circle** mode *(Drag & Drop is also supported)* |
+| **`Ctrl` + `Mouse Wheel`** | Adjust background opacity in **Overlay** mode (12% – 98%) |
 
-| \*\*`1` – `5`\*\* | Переключение между режимами визуализации |
+---
 
-| \*\*`O`\*\* | Включить режим \*\*Overlay\*\* (поверх всех окон) |
+## `04` // INSTALLATION
 
-| \*\*`W`\*\* / \*\*`Esc`\*\* | Вернуться в обычный оконный режим |
+### Option A: Standalone Installer (Recommended)
+1. Go to the **Releases** tab on the right side of the repository page.
+2. Download the latest `NothingAudio_Setup.exe`.
+3. Run the installer and follow the on-screen instructions.
 
-| \*\*`F11`\*\* | Полноэкранный режим |
-
-| \*\*`C`\*\* | Выбрать собственную картинку для режима \*\*Circle\*\* \*(также поддерживается Drag \& Drop)\* |
-
-| \*\*`Ctrl` + `Колёсико мыши`\*\* | Регулировка прозрачности фона в режиме \*\*Overlay\*\* (12% – 98%) |
-
-
-
-\---
-
-
-
-\## `04` // УСТАНОВКА
-
-
-
-\### Вариант А: Готовый установщик (рекомендуется)
-
-1\. Перейдите во вкладку \[\*\*Releases\*\*](../../releases).
-
-2\. Скачайте актуальный \*\*`NothingAudio\_Setup.exe`\*\*.
-
-3\. Запустите установщик и следуйте инструкциям на экране.
-
-
-
-\### Вариант Б: Запуск из исходного кода
-
+### Option B: Run from Source
 ```bash
-
-git clone \[https://github.com/Ehbard01/Nothing\_Audio\_Visualizer\_Windows.git](https://github.com/Ehbard01/Nothing\_Audio\_Visualizer\_Windows.git)
-
-cd Nothing\_Audio\_Visualizer\_Windows
-
-
+git clone [https://github.com/Ehbard01/Nothing_Audio_Visualizer_Windows.git](https://github.com/Ehbard01/Nothing_Audio_Visualizer_Windows.git)
+cd Nothing_Audio_Visualizer_Windows
 
 python -m venv .venv
-
-.venv\\Scripts\\activate
-
+.venv\Scripts\activate
 pip install -r requirements.txt
 
-
-
-python nothing\_audio.py
-
+python nothing_audio.py
